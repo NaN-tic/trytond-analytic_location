@@ -134,6 +134,15 @@ class LocationCompany(AnalyticMixin, ModelSQL, ModelView):
     def default_company():
         return Transaction().context.get('company')
 
+    def get_rec_name(self, name):
+        if self.location:
+            return self.location.rec_name
+        return super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('location.rec_name', *clause[1:])]
+
 
 class AnalyticAccountEntry(metaclass=PoolMeta):
     __name__ = 'analytic.account.entry'
