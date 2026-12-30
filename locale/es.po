@@ -49,3 +49,15 @@ msgstr "Usuario modificación"
 msgctxt "model:stock.location.company,name:"
 msgid "Stock Location by Company"
 msgstr "Ubicación por empresa"
+
+msgctxt "field:stock.location,analytic_accounts:"
+msgid "Analytic Accounts"
+msgstr "Cuentas analíticas"
+
+msgctxt "model:ir.rule.group,name:rule_group_company_location"
+msgid "Location Company Rule"
+msgstr "Regla de ubicaciones por empresa"
+
+msgctxt "model:stock.location.company,string:"
+msgid "Stock Location Company"
+msgstr "Ubicación por empresa"
